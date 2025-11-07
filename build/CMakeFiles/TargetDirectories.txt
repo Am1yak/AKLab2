@@ -1,0 +1,4 @@
+/scripts/mini_calc/build/CMakeFiles/calc.dir
+/scripts/mini_calc/build/CMakeFiles/app.dir
+/scripts/mini_calc/build/CMakeFiles/edit_cache.dir
+/scripts/mini_calc/build/CMakeFiles/rebuild_cache.dir
